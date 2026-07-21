@@ -36,3 +36,5 @@ else
   fi
 fi
 
+
+# Este script consulta info de elementos
